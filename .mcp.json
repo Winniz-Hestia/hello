@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "autocad": {
+      "type": "stdio",
+      "command": "C:\\Users\\Windows\\Desktop\\AutoCAD\\.venv\\Scripts\\cad-mcp.exe",
+      "args": [],
+      "env": {
+        "CAD_MCP_TOOL_PROFILE": "full"
+      }
+    }
+  }
+}
